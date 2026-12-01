@@ -786,3 +786,29 @@ button {
         font-size: 9px;
     }
 }
+
+
+.opcoes_sala {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.opcoes_sala .btn_entrar {
+    margin-top: 5px;
+}
+
+#campo_codigo_sala {
+    margin-top: 15px;
+}
+
+#campo_codigo_sala .btn_entrar {
+    margin-top: 12px;
+}
+
+#codigo_sala {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
