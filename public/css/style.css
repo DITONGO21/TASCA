@@ -382,6 +382,12 @@ button {
     border-right: var(--borda);
 }
 
+.padrao_telhas {
+    background-image: url("../images/azulejo.svg");
+    background-repeat: repeat;
+    background-size: 100px 100px;
+}
+
 .sidebar_heading {
     display: flex;
     justify-content: space-between;
